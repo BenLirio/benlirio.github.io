@@ -8,6 +8,15 @@
     "icon": "icon-512.png"
   },
   {
+    "name": "Dawn of War IV reference",
+    "date": "Fall 2026",
+    "status": "ongoing",
+    "blurb": "Squad stats, wargear and matchups for the game, read from its files.",
+    "demo": "https://benlirio.com/dawn-of-war/",
+    "source": "https://github.com/BenLirio/dawn-of-war",
+    "icon": "icons/dawn-of-war-iv-reference.png"
+  },
+  {
     "name": "AI Spaceship Generator",
     "date": "Fall 2025",
     "status": "mostly works",

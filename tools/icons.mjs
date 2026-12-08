@@ -60,6 +60,8 @@ export const ICONS = [
     actions: [drag(260, 140, 520, 360, 40), drag(540, 150, 280, 380, 40), drag(300, 380, 500, 130, 40)], after: 700 },
   { slug: 'gpt-in-education', url: `${LOCAL}/gpt-in-education/`, vw: 900, vh: 900,
     clip: { x: 0, y: 0, width: 300, height: 300 }, wait: 1500 },
+  { slug: 'dawn-of-war-iv-reference', url: 'https://benlirio.com/dawn-of-war/#unit/unit_spm_intercessor_boltrifle_default', vw: 1440, vh: 900,
+    clip: { x: 141, y: 190, width: 360, height: 360 }, wait: 9000 },
   { slug: 'space-ship-generator', url: 'https://benlirio.com/space-ship-client/', vw: 1280, vh: 720,
     clip: { x: 280, y: 0, width: 720, height: 720 }, wait: 6000 },
   { slug: 'ai-conways-game-of-life', url: 'https://benlirio.com/the-one-prompt/', vw: 1280, vh: 900,
